@@ -10,3 +10,4 @@ deployment:
     - /bin/cp collaborate.html "$DEPLOYPATH"
     - /bin/cp contact.html "$DEPLOYPATH"
     - /bin/cp nowruz-as-now.html "$DEPLOYPATH"
+    - /bin/cp chill-e-chelleh.html "$DEPLOYPATH"
